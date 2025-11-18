@@ -1,0 +1,4 @@
+Ralph Tago - Ralph
+
+My expectations in this preparatory course, are to expand my knowledge and to familiarize myself in web development specifically the tools that are needed, such as git, html, css, sublime, and javascript. I also believe that this will greatly help me in the upcoming main course, as well as applying for a stable career in the tech industry.
+
