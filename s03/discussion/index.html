@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>HTML - Forms and Semantic HTML</title>
+	</head>
+	<body>
+
+		<header>
+			<h1>HTML - Forms and Semantic HTML</h1>
+		</header>
+
+		<main>
+			<section>
+				<h2>HTML Forms</h2>
+				<p><em>Input elements that make up a form</em></p>
+
+
+				<form action="https://google.com">
+					<!-- "for" value must match the id of the element associated wt it -->
+					<label for="full_name">Full Name:</label>
+					<br>
+					<input type="text" name="full _name" id="full_name" required autocomplete="on">
+					<br>
+<!-- br means break -->
+					<label for="birth_date">Birth date:</label>
+					<br>
+					<input type="date" name="birth_date" id="birth_date" required>
+					<br>
+
+					<label for="age">Age:</label>
+					<br>
+					<input type="number" name="age" id="age" required>
+					<br>
+
+					<label for="Notes">Notes:</label>
+					<br>
+					<textarea name="Notes" id="Notes"></textarea>
+					<br>
+
+					<button type="Submit">Submit</button>
+					<button type="Reset">Reset</button>
+				</form>
+			</section>
+		</main>
+	</body>
+</html>
