@@ -1,0 +1,69 @@
+/*
+	CSS Syntax
+
+	selector {
+		property: value;
+
+	}
+*/
+
+/*Universal Selector yung * */
+
+*{
+
+	font-family: "Courier New", monospace;
+}
+
+/*Type Selector - selects elements with the specified tag name*/
+h1 {
+
+font-family: "Tahoma", sans-serif;
+}
+
+body {
+	background-color: skyblue;
+}
+
+section {
+	text-align: center;
+}
+
+nav {
+	background-color: white;
+	text-align: center;
+	padding: 15px;
+}
+
+a {
+
+text-decoration: none;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+.tech-img {
+	height: 200px;
+	width: 200px;
+}
+
+/*Class selector uses .*/
+.nav-link {
+	font-size: 25px;
+}
+
+.title {
+	color: green;
+}
+
+/*ID Selector*/
+#hello {
+	color: red;
+}
+
+#logo {
+	height: 300px;
+	width: 300px;
+	border-radius: 150px;
+}
