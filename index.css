@@ -1,0 +1,60 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	text-align: center;
+}
+
+nav {
+    background-color: darkred;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    margin-right: 12px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+#landing {
+    padding: 50px;
+}
+
+#landing > * {
+    margin: 5px 0;
+}
+
+.card {
+    padding: 30px;
+    text-align: center;
+    display: inline-block;
+}
+
+.card-img {
+    width: 300px;
+    height: 300px;
+    object-fit: fill;
+}
+
+footer {
+	color: white;
+    background-color: darkred;
+    text-align: center;
+    padding: 10px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 5px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
